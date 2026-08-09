@@ -9,7 +9,7 @@ pub use constants::*;
 pub use instructions::*;
 pub use state::*;
 
-declare_id!("EjymiXi4eWFKdCJmQKjHv9nFr3uFmaUYQJaicQjTbrcn");
+declare_id!("Dh3ghwJzES7ZU8vsYMf1vPWt9i9g599vKVfCGZc3x8jo");
 
 #[program]
 pub mod diamond_hands {
